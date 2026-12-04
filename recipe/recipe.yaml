@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: kent
-  version: 2.2.0
+  version: "2.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/kent-${{ version }}.tar.gz
-  sha256: a34a3705a253470681c673f4c244e953c0cda9d9c6c6e6df498acca86a6db804
+  sha256: 95bb1862e943efa35be34970ac85908aa6838c9a1f596f8d0f81f8e873d335ee
 
 build:
   number: 0
